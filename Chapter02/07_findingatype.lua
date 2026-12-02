@@ -9,3 +9,8 @@ print (type(var2))
 print (type(var3))
 print(var4)
 print(var5)
+
+var6 = true
+print(type(var6))
+print(type(type(var6))) -- type returns a string
+print(type(type(type(var6))))  -- type returns a string

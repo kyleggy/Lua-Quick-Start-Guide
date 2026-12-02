@@ -10,3 +10,9 @@ five = 3 + 2
 print (five)
 print (2 + 2)
 print (five + 1)
+
+randomNumber = 1.99
+print("ceil number of " .. randomNumber .. " is " .. math.ceil(randomNumber))
+print("floor number of " .. randomNumber .. " is " .. math.floor(randomNumber))
+randomNumber = 5.999999 + randomNumber
+print(randomNumber)

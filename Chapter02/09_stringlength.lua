@@ -11,3 +11,9 @@ print(count_func)
 -- Use string literatls, in place
 print (#"hello, world")
 print (string.len("hello, world"))
+
+
+first = string.len("first");
+second = #"second";
+total = first + second;
+print(total)

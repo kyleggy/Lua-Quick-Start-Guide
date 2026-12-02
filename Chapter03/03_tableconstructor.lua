@@ -5,6 +5,7 @@ colors = {
 }
 print ("red: " .. colors.red)
 print ("green: " .. colors["green"])
+print ("green: " .. colors[green])
 print ("blue: " .. colors.blue)
 
 colors = { r = "#ff0000", ["g"] = "#00ff00", [3] = "#0000ff"}
